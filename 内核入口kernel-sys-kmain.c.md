@@ -1,5 +1,5 @@
-`void kmain(void)`
-`23 {`
+<br>void kmain(void)
+<br>23 {
 `... `
 `28   kGDT_init();`
 `29   kIDT_init();`
