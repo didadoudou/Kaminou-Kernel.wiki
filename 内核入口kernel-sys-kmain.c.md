@@ -11,7 +11,7 @@
 <br> 12 multiboot_header:
 <br> 13     dd  0x1BADB002 //MBOOT_MAGIC
 <br> 14     dd  0x00000003 //MBOOT_FLAGS
-<br> 15     dd  -0x1BADB005 //MBOOT_CHECKSUM
+<br> 15     dd  -0x1BADB005 //MBOOT_CHECKSUM = -(MBOOT_MAGIC + MBOOT_FLAGS)
 <br> 16 
 <br> 17 start:
 <br> 18     call    kmain
